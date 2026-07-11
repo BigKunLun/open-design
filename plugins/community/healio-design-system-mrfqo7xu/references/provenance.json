@@ -1,0 +1,33 @@
+{
+  "candidateId": "0ab9e044-b8c4-4ef3-a144-5b99319153cc",
+  "projectId": "d7717fe2-d0e1-4adb-87d4-db08a95bb93c",
+  "runId": "8eef6c4c-e0c2-497c-9517-befe73656456",
+  "conversationId": "429b11d3-7101-40e8-8991-d3255b7683ef",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, CLAUDE.md after a successful run.",
+    "detectedAt": 1783735698403
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 5889,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1831,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "CLAUDE.md",
+      "label": "CLAUDE.md",
+      "size": 938,
+      "copied": true
+    }
+  ]
+}

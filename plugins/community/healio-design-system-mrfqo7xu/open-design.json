@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "healio-design-system-mrfqo7xu",
+  "title": "Healio — Design System",
+  "version": "0.1.0",
+  "description": "Healio is an **AI health-steward app for middle-aged & older adults (中老年)**. The in-app agent **「共比邻」**（健康管家人格，当前锁定；家人小安 / 健康教练作为备用人格保留）watches a wearable's signals and explains them in plain, calm language — patient, ne",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
